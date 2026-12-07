@@ -28,7 +28,7 @@ PROFILE = [
     ("Kernel", "Computer Engineering Student"),
     ("IDE", "T3 Code"),
     None,
-    ("Languages.Programming", "TypeScript, JavaScript, Python, Kotlin"),
+    ("Languages.Programming", "TypeScript, Java, Python, Kotlin"),
     ("Languages.Computer", "HTML, CSS, SQL, JSON"),
     ("Languages.Real", "Turkish, English, Arabic, French"),
     None,

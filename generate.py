@@ -211,10 +211,12 @@ def build_lines(stats):
 # ---------------------------------------------------------------- SVG
 def render(lines, art, theme):
     font, line_h, char_w = 16, 20, 9.6
-    art_x, info_x, top = 15, 15 + 41 * char_w, 30
-    rows = max(len(lines), len(art))
+    # Portre daha küçük yazıyla çizilir: aynı alana 50x31 karakter sığar, yüz daha net çıkar
+    art_font, art_line_h, art_char_w = 13, 16, 7.8
+    art_x, top = 15, 30
+    info_x = art_x + 51 * art_char_w
     width = int(info_x + (WIDTH + 1) * char_w)
-    height = top + rows * line_h
+    height = int(max(top + len(lines) * line_h, top + len(art) * art_line_h))
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,\'DejaVu Sans Mono\',monospace" '
@@ -225,10 +227,10 @@ def render(lines, art, theme):
         "text,tspan{white-space:pre}"
         "</style>",
         f'<rect width="{width}px" height="{height}px" fill="{theme["bg"]}" rx="15"/>',
-        f'<text x="{art_x}" y="{top}" class="text">',
+        f'<text x="{art_x}" y="{top}" class="text" font-size="{art_font}px">',
     ]
     for i, line in enumerate(art):
-        out.append(f'<tspan x="{art_x}" y="{top + i * line_h}">{escape(line.replace(" ", NBSP))}</tspan>')
+        out.append(f'<tspan x="{art_x}" y="{top + i * art_line_h}">{escape(line.replace(" ", NBSP))}</tspan>')
     out.append("</text>")
     out.append(f'<text x="{info_x}" y="{top}" class="text">')
     for i, parts in enumerate(lines):

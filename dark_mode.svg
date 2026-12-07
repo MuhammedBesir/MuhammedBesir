@@ -1,55 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'DejaVu Sans Mono',monospace" width="1051px" height="530px" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'DejaVu Sans Mono',monospace" width="1056px" height="526px" font-size="16px">
 <style>.text{fill:#c9d1d9} .key{fill:#ffa657} .value{fill:#a5d6ff} .dim{fill:#616e7f} .add{fill:#3fb950} .del{fill:#f85149} text,tspan{white-space:pre}</style>
-<rect width="1051px" height="530px" fill="#161b22" rx="15"/>
-<text x="15" y="30" class="text">
+<rect width="1056px" height="526px" fill="#161b22" rx="15"/>
+<text x="15" y="30" class="text" font-size="13px">
 <tspan x="15" y="30"></tspan>
-<tspan x="15" y="50">               ;()t?+!,</tspan>
-<tspan x="15" y="70">              :^'...itr-;</tspan>
-<tspan x="15" y="90">             ;{JOwwh#@@Mz;^</tspan>
-<tspan x="15" y="110">            _,o@%@@@@@B@@c'</tspan>
-<tspan x="15" y="130">            ,{8kqmOMqvQOb*;</tspan>
-<tspan x="15" y="150">            .jWxzcn*hYQwo8u}</tspan>
-<tspan x="15" y="170">            [nW*h**W@&amp;*B@W*L</tspan>
-<tspan x="15" y="190">            tdhW#hdJYdhb*M@C</tspan>
-<tspan x="15" y="210">             p#bb0ZCJwdp*o(</tspan>
-<tspan x="15" y="230">              )0ZdhbdW%obY</tspan>
-<tspan x="15" y="250">               nJcOkohZXLq</tspan>
-<tspan x="15" y="270">               nhf[i;,|0#%/-i?</tspan>
-<tspan x="15" y="290">          }-_++ZWbZnfXdWW@X)f]tL[</tspan>
-<tspan x="15" y="310">        fzn1i-BBkkbqwdo#@k~]f/:mdY/</tspan>
-<tspan x="15" y="330">      ~ujjY1'^u&amp;8M#awq#*Y+-)t/_{OZZU/x</tspan>
-<tspan x="15" y="350">     xn(:.|t;+^]nC00Cvt-:{[|(t1+tQY(Xww(</tspan>
-<tspan x="15" y="370">   tzcxr?.|t!__~!!;::~+-{{}|}t})xcv(JnJY</tspan>
-<tspan x="15" y="390"> [xfj]vc)`[x}_[--?1({}[{}?/11)/unxY)cfcf</tspan>
-<tspan x="15" y="410">!rj([?nrn-:tx?)}__?1[]}{[{/}){jvcc)]cjr(</tspan>
-<tspan x="15" y="430">|f+f1ixxxj,;(|[|]?]]]}{}]1))[(cCX||(X([z</tspan>
-<tspan x="15" y="450">(j?_}?jrfrt'~(()(]]{[[}]]()1[nv{zCJ|J?[t</tspan>
-<tspan x="15" y="470">{f)?:ir/r|nj';|)|{}){[[?{1{-|x[-}{{fC~{}</tspan>
-<tspan x="15" y="490">}tj1~in)1){nji1|/[~}{[??)?!{j1{|//frC~1)</tspan>
-<tspan x="15" y="510">]f??~:xt1[[]tx+[t|?~-__[)~+j1]///rnuC-1)</tspan>
+<tspan x="15" y="46"></tspan>
+<tspan x="15" y="62">                   `:;;,`</tspan>
+<tspan x="15" y="78">                .:--;;,```,;;`</tspan>
+<tspan x="15" y="94">               '''......'':-;`  .</tspan>
+<tspan x="15" y="110">               .:;~=+++coXQ%%%O=''.</tspan>
+<tspan x="15" y="126">            :'.o0O0000Q#%%@@@@@%X;'.</tspan>
+<tspan x="15" y="142">            ::-0#QQ#%%%@@@@@@@@@@X,`</tspan>
+<tspan x="15" y="158">           .,,c##QXoccxOOc~,,-=iO0~`.</tspan>
+<tspan x="15" y="174">           .`,xO=;,;`.'+O-'':;~=cQo::</tspan>
+<tspan x="15" y="190">            .,0X=;,``;=o%Qc+~=oQ##X;+.</tspan>
+<tspan x="15" y="206">            ,:x00OXX00oO#@#O#%@@%#XoX:</tspan>
+<tspan x="15" y="222">            -i+O%@@#X=i+ic+i==cXO0OOO:</tspan>
+<tspan x="15" y="238">            ;ooOxoc+io=:.'~xX+=ooXxX+</tspan>
+<tspan x="15" y="254">             iQXXxXc;;;~-=+++iixxx-</tspan>
+<tspan x="15" y="270">               ;+cixOOXi~=cO0Oo++=.</tspan>
+<tspan x="15" y="286">                '-~==xO###%%QOcc++</tspan>
+<tspan x="15" y="302">                 i~~;-icoxoi=;;-iQ-</tspan>
+<tspan x="15" y="318">                 xX~`........:iX#@O-:`.`</tspan>
+<tspan x="15" y="334">                 x#Oc~,'..':=xQ%@@@+=-,.';;</tspan>
+<tspan x="15" y="350">       `-+`,;`' X%#QOxi~;;-=c0#@@@@;-;~+:.-Xo~</tspan>
+<tspan x="15" y="366">     =ooi+;:  X@@%QOOXoccioXQ##%%@~':,-+;`.o00xi;</tspan>
+<tspan x="15" y="382">   ,Xoxxxo:...:0@%Q0XXxo++ioO#%#X;.':;==-:.`OQ#0XO</tspan>
+<tspan x="15" y="398"> ,ic+`:+xX;``'..+Q%%#QOOo+=ixOc:.'`::~~-~,:.-i##0O</tspan>
+<tspan x="15" y="414">XQ+~=...:+~'````..',~+iii+-`...''::`,~;~~,:.:=XOX=</tspan>
+<tspan x="15" y="430">x0+ii'..,o;''```'`'........''''':,``-;:-~:,.;~ioo,</tspan>
+<tspan x="15" y="446">=XXxc:..`c~:'```'''`:::````:``:::``;-,`,;';`i=c+o+</tspan>
+<tspan x="15" y="462">,oxxo~'.'~c;;',,:`'..`,;,,```:,:``:-;::;:,-ic=+=o-</tspan>
+<tspan x="15" y="478">:cococ;.'.i~=',-;`'...`,,```:::`:`;;,`:;'~~cccco,:</tspan>
+<tspan x="15" y="494">`icoccc:...=;-`--;:'````:``,,:::'`;,,`:`,=+xoxc`'`</tspan>
+<tspan x="15" y="510">'=iccic+....:;-,~~,:``````:::::``,;,,,:.=+oXX=,,-=</tspan>
 </text>
-<text x="408.59999999999997" y="30" class="text">
-<tspan x="408.59999999999997" y="30"><tspan class="text">muhammed@besir </tspan><tspan class="dim">───────────────────────────────────────────────────</tspan></tspan>
-<tspan x="408.59999999999997" y="50"><tspan class="dim">. </tspan><tspan class="key">OS</tspan><tspan class="text">:</tspan><tspan class="dim"> .................... </tspan><tspan class="value">Fedora Linux (KDE), Windows 11, Android</tspan></tspan>
-<tspan x="408.59999999999997" y="70"><tspan class="dim">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dim"> ............................ </tspan><tspan class="value">23 years, 5 months, 21 days</tspan></tspan>
-<tspan x="408.59999999999997" y="90"><tspan class="dim">. </tspan><tspan class="key">Host</tspan><tspan class="text">:</tspan><tspan class="dim"> ........................... </tspan><tspan class="value">Eskişehir Technical University</tspan></tspan>
-<tspan x="408.59999999999997" y="110"><tspan class="dim">. </tspan><tspan class="key">Kernel</tspan><tspan class="text">:</tspan><tspan class="dim"> ........................... </tspan><tspan class="value">Computer Engineering Student</tspan></tspan>
-<tspan x="408.59999999999997" y="130"><tspan class="dim">. </tspan><tspan class="key">IDE</tspan><tspan class="text">:</tspan><tspan class="dim"> ................................................... </tspan><tspan class="value">T3 Code</tspan></tspan>
-<tspan x="408.59999999999997" y="150"><tspan class="dim">.</tspan></tspan>
-<tspan x="408.59999999999997" y="170"><tspan class="dim">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="text">:</tspan><tspan class="dim"> .. </tspan><tspan class="value">TypeScript, Java, Python, Kotlin</tspan></tspan>
-<tspan x="408.59999999999997" y="190"><tspan class="dim">. </tspan><tspan class="key">Languages.Computer</tspan><tspan class="text">:</tspan><tspan class="dim"> ....................... </tspan><tspan class="value">HTML, CSS, SQL, JSON</tspan></tspan>
-<tspan x="408.59999999999997" y="210"><tspan class="dim">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">:</tspan><tspan class="dim"> ............... </tspan><tspan class="value">Turkish, English, Arabic, French</tspan></tspan>
-<tspan x="408.59999999999997" y="230"><tspan class="dim">.</tspan></tspan>
-<tspan x="408.59999999999997" y="250"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Finance</tspan><tspan class="text">:</tspan><tspan class="dim"> .... </tspan><tspan class="value">BIST &amp; crypto TA, algo finance, blockchain</tspan></tspan>
-<tspan x="408.59999999999997" y="270"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Growth</tspan><tspan class="text">:</tspan><tspan class="dim"> ................ </tspan><tspan class="value">Psychology, motivation, reading</tspan></tspan>
-<tspan x="408.59999999999997" y="290"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Social</tspan><tspan class="text">:</tspan><tspan class="dim"> ............... </tspan><tspan class="value">Chess, football, music, cultures</tspan></tspan>
-<tspan x="408.59999999999997" y="310"><tspan class="dim">.</tspan></tspan>
-<tspan x="408.59999999999997" y="330"><tspan class="text">- </tspan><tspan class="text">Contact </tspan><tspan class="dim">────────────────────────────────────────────────────────</tspan></tspan>
-<tspan x="408.59999999999997" y="350"><tspan class="dim">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="text">:</tspan><tspan class="dim"> ....................................... </tspan><tspan class="value">muhammed-beşir</tspan></tspan>
-<tspan x="408.59999999999997" y="370"><tspan class="dim">. </tspan><tspan class="key">GitHub</tspan><tspan class="text">:</tspan><tspan class="dim"> .......................................... </tspan><tspan class="value">MuhammedBesir</tspan></tspan>
-<tspan x="408.59999999999997" y="390"><tspan class="dim">.</tspan></tspan>
-<tspan x="408.59999999999997" y="410"><tspan class="text">- </tspan><tspan class="text">GitHub Stats </tspan><tspan class="dim">───────────────────────────────────────────────────</tspan></tspan>
-<tspan x="408.59999999999997" y="430"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan><tspan class="text">:</tspan><tspan class="dim"> ...... </tspan><tspan class="value">10 {Contributed: 10}</tspan><tspan class="text"> | </tspan><tspan class="key">Stars</tspan><tspan class="text">:</tspan><tspan class="dim"> .................. </tspan><tspan class="value">0</tspan></tspan>
-<tspan x="408.59999999999997" y="450"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan><tspan class="text">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="value">162</tspan><tspan class="text"> | </tspan><tspan class="key">Followers</tspan><tspan class="text">:</tspan><tspan class="dim"> .............. </tspan><tspan class="value">5</tspan></tspan>
-<tspan x="408.59999999999997" y="470"><tspan class="dim">. </tspan><tspan class="key">Lines of Code on GitHub</tspan><tspan class="text">:</tspan><tspan class="dim"> ......... </tspan><tspan class="value">44,869 </tspan><tspan class="text">( </tspan><tspan class="add">63,773++</tspan><tspan class="text">, </tspan><tspan class="del">18,904--</tspan><tspan class="text"> )</tspan></tspan>
+<text x="412.8" y="30" class="text">
+<tspan x="412.8" y="30"><tspan class="text">muhammed@besir </tspan><tspan class="dim">───────────────────────────────────────────────────</tspan></tspan>
+<tspan x="412.8" y="50"><tspan class="dim">. </tspan><tspan class="key">OS</tspan><tspan class="text">:</tspan><tspan class="dim"> .................... </tspan><tspan class="value">Fedora Linux (KDE), Windows 11, Android</tspan></tspan>
+<tspan x="412.8" y="70"><tspan class="dim">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dim"> ............................ </tspan><tspan class="value">23 years, 5 months, 21 days</tspan></tspan>
+<tspan x="412.8" y="90"><tspan class="dim">. </tspan><tspan class="key">Host</tspan><tspan class="text">:</tspan><tspan class="dim"> ........................... </tspan><tspan class="value">Eskişehir Technical University</tspan></tspan>
+<tspan x="412.8" y="110"><tspan class="dim">. </tspan><tspan class="key">Kernel</tspan><tspan class="text">:</tspan><tspan class="dim"> ........................... </tspan><tspan class="value">Computer Engineering Student</tspan></tspan>
+<tspan x="412.8" y="130"><tspan class="dim">. </tspan><tspan class="key">IDE</tspan><tspan class="text">:</tspan><tspan class="dim"> ................................................... </tspan><tspan class="value">T3 Code</tspan></tspan>
+<tspan x="412.8" y="150"><tspan class="dim">.</tspan></tspan>
+<tspan x="412.8" y="170"><tspan class="dim">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="text">:</tspan><tspan class="dim"> .. </tspan><tspan class="value">TypeScript, JavaScript, Python, Kotlin</tspan></tspan>
+<tspan x="412.8" y="190"><tspan class="dim">. </tspan><tspan class="key">Languages.Computer</tspan><tspan class="text">:</tspan><tspan class="dim"> ....................... </tspan><tspan class="value">HTML, CSS, SQL, JSON</tspan></tspan>
+<tspan x="412.8" y="210"><tspan class="dim">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">:</tspan><tspan class="dim"> ............... </tspan><tspan class="value">Turkish, English, Arabic, French</tspan></tspan>
+<tspan x="412.8" y="230"><tspan class="dim">.</tspan></tspan>
+<tspan x="412.8" y="250"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Finance</tspan><tspan class="text">:</tspan><tspan class="dim"> .... </tspan><tspan class="value">BIST &amp; crypto TA, algo finance, blockchain</tspan></tspan>
+<tspan x="412.8" y="270"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Growth</tspan><tspan class="text">:</tspan><tspan class="dim"> ................ </tspan><tspan class="value">Psychology, motivation, reading</tspan></tspan>
+<tspan x="412.8" y="290"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Social</tspan><tspan class="text">:</tspan><tspan class="dim"> ............... </tspan><tspan class="value">Chess, football, music, cultures</tspan></tspan>
+<tspan x="412.8" y="310"><tspan class="dim">.</tspan></tspan>
+<tspan x="412.8" y="330"><tspan class="text">- </tspan><tspan class="text">Contact </tspan><tspan class="dim">────────────────────────────────────────────────────────</tspan></tspan>
+<tspan x="412.8" y="350"><tspan class="dim">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="text">:</tspan><tspan class="dim"> ....................................... </tspan><tspan class="value">muhammed-beşir</tspan></tspan>
+<tspan x="412.8" y="370"><tspan class="dim">. </tspan><tspan class="key">GitHub</tspan><tspan class="text">:</tspan><tspan class="dim"> .......................................... </tspan><tspan class="value">MuhammedBesir</tspan></tspan>
+<tspan x="412.8" y="390"><tspan class="dim">.</tspan></tspan>
+<tspan x="412.8" y="410"><tspan class="text">- </tspan><tspan class="text">GitHub Stats </tspan><tspan class="dim">───────────────────────────────────────────────────</tspan></tspan>
+<tspan x="412.8" y="430"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan><tspan class="text">:</tspan><tspan class="dim"> ...... </tspan><tspan class="value">19 {Contributed: 18}</tspan><tspan class="text"> | </tspan><tspan class="key">Stars</tspan><tspan class="text">:</tspan><tspan class="dim"> .................. </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="412.8" y="450"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan><tspan class="text">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="value">164</tspan><tspan class="text"> | </tspan><tspan class="key">Followers</tspan><tspan class="text">:</tspan><tspan class="dim"> .............. </tspan><tspan class="value">5</tspan></tspan>
+<tspan x="412.8" y="470"><tspan class="dim">. </tspan><tspan class="key">Lines of Code on GitHub</tspan><tspan class="text">:</tspan><tspan class="dim"> ....... </tspan><tspan class="value">107,800 </tspan><tspan class="text">( </tspan><tspan class="add">168,415++</tspan><tspan class="text">, </tspan><tspan class="del">60,615--</tspan><tspan class="text"> )</tspan></tspan>
 </text></svg>
